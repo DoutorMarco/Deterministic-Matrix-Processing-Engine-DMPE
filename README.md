@@ -22,12 +22,16 @@ Applied Health & Signal Modules: Experimental analytical modules exploring physi
 🚀 Active Operation & Benchmarks The framework includes telemetry and benchmarking scripts for local experimentation.
 Monitored Parameters: Battery, thermal readings, and system/voltage telemetry via diagnostic/check modules (such as xeon_check.rs and logging utilities).
 Performance & Reproducibility: Execution times, compilation overhead, and stress-test logs vary by workload and hardware state; benchmark scripts and reports in the repository document observed test runs rather than universal zero-latency or zero-error guarantees.
+
 🏛️ Research & International Context This repository documents ongoing independent technical research and engineering prototypes spanning applied cryptography, systems security, distributed computing, and biomedical/health data analytics—intended to support technical review, collaborative research, and doctoral (PhD) applications in Europe.
+
 🛠️ Tech Stack Rust: Low-level systems and hardware-interface modules (Cargo.toml, .cargo, *.rs).
 Python: Telemetry engines, data/audit scripts, and analytical tooling (*.py).
 Go: Concurrent networking and synchronization components (*.go).
+
 👤 Leadership & Contributors Lead Architect: Marco Antonio do Nascimento
 Collaborators / Strategy: Michael Mulholland
 Research Areas: Applied Cryptography, Systems & Hardware Security, Distributed Computing, Health/Biomedical Data Analytics.
+
 ⚖️ License (MIT) Copyright (c) 2024–2026 Marco Antonio do Nascimento
 "Soli Deo Gloria"
